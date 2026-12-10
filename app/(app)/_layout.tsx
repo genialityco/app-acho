@@ -156,7 +156,7 @@ export default function ProtectedLayout() {
         storeUrl = data.results[0]?.trackViewUrl;
       } else if (Device.osName === "Android") {
         storeUrl = `https://play.google.com/store/apps/details?id=${Application.applicationId}`;
-        latestVersion = "1.0.11";
+        latestVersion = "1.0.12";
       }
 
       // Obtenemos la versión actual desde OTA o la versión nativa
